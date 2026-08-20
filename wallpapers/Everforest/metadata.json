@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "Everforest",
+        "Name": "Everforest"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}
